@@ -630,3 +630,9 @@
   proto: RMCBox458SOCOM
   category: MRContactStoreAmmo
   price: 4
+
+- type: contactStoreEntry
+  id: MRContactStoreSMGL7A3SquashHead
+  proto: RMCMagazineSMGL7A3SquashHead
+  category: MRContactStoreAmmo
+  price: 4
